@@ -2,7 +2,8 @@
 
 /**
  * Fall detection: body horizontal and low in frame (lying down).
- * Excludes plank and pushup where horizontal is normal.
+ * Skipped for exercises where a horizontal torso is normal (floor core work,
+ * push-ups, hip hinges, dips, burpees).
  */
 
 export interface LandmarkPoint {
@@ -59,6 +60,14 @@ const HORIZONTAL_SAFE = new Set<string>([
   "pushup_knee",
   "pushup_incline",
   "crunch",
+  "bicycle_crunch",
+  "sit_up",
+  "dead_bug",
+  "bird_dog",
+  "glute_bridge",
+  "hip_thrust",
+  "mountain_climber",
+  "burpee",
   "deadlift",
   "rdl",
   "dip",
